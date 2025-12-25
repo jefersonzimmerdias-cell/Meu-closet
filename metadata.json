@@ -1,0 +1,8 @@
+{
+  "name": "Meu Closet",
+  "description": "Um assistente de moda personalizado com tecnologia Gemini 2.5. Envie sua foto, defina seu estilo e experimente roupas virtualmente ou encontre onde comprá-las.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
